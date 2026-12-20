@@ -1,0 +1,43 @@
+name: Build Desktop Apps (macOS DMG & Windows EXE)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install ffmpeg
+        run: brew install ffmpeg
+      - name: Install dependencies
+        run: pip install -r requirements.txt pyinstaller
+      - name: Build macOS .app and .dmg
+        run: python build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YouTube-Playlist-Downloader-macOS
+          path: dist/YouTube-Playlist-Downloader-macOS.dmg
+
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install ffmpeg
+        run: choco install ffmpeg -y
+      - name: Install dependencies
+        run: pip install -r requirements.txt pyinstaller
+      - name: Build Windows .exe
+        run: python build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YouTube-Playlist-Downloader-Windows
+          path: dist/YouTube Playlist Downloader.exe
