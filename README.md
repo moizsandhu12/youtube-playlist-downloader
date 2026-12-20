@@ -2,6 +2,11 @@
 
 Download up to **100 songs** from a YouTube playlist as audio files (`mp3`, `m4a`, `opus`, `wav`, `flac`, or native `best` audio).
 
+## Download (v1.0.0)
+Pre-built desktop apps are available on the [GitHub Releases page](https://github.com/moizsandhu12/youtube-playlist-downloader/releases/tag/v1.0.0):
+- **macOS (Apple Silicon):** `YouTube-Playlist-Downloader-macOS-AppleSilicon.dmg`
+- **Windows:** `YouTube-Playlist-Downloader-Windows.exe`
+
 ## Features
 - Hard-capped at **100 songs** per run (`--limit 1..100`, default `100`).
 - Supports both **CLI arguments** and **interactive mode** (run with no arguments).
