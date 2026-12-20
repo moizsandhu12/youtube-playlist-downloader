@@ -48,3 +48,11 @@ Pre-built desktop apps are available on the [GitHub Releases page](https://githu
 ```bash
 .venv/bin/python -m unittest discover -s tests -v
 ```
+
+## Buy Me a Coffee ☕
+If you find this project useful, feel free to support via Bitcoin (Trust Wallet):
+
+```text
+bc1qzad2vwyypux6kfgn0jz9wp3q0ngukhsqyaj6sz
+```
+
