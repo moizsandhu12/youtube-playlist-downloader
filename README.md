@@ -49,6 +49,12 @@ Pre-built desktop apps are available on the [GitHub Releases page](https://githu
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
+## Contributors & Tools
+Built with the help of:
+- **Antigravity**
+- **Visual Studio Code**
+- **Claude**
+
 ## Buy Me a Coffee ☕
 If you find this project useful, feel free to support via Bitcoin (Trust Wallet):
 
